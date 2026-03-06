@@ -1,0 +1,141 @@
+{
+  "basics": {
+    "name": "Rajat Ranjan",
+    "title": "Software Engineer",
+    "summary": "Software Engineer and Associate Consultant experienced in building cloud-native applications and AI-driven solutions. Currently working at Alletec as an Associate Consultant in Microsoft Dynamics 365 Business Central, designing scalable application features, backend logic, and workflow automation for business systems. Hands-on experience with Copilot agents, Power BI dashboards, API integrations, and data-driven solutions. Skilled in python, JavaScript/TypeScript, React, Node.js, SQL, and AWS, with a strong focus on performance optimization, system reliability, and automation.",
+    "location": "New delhi / Vellore, Tamil Nadu, India",
+    "email": "rajatranjan174@gmail.com",
+    "phone": "8178623747",
+    "links": [
+      {
+        "name": "LinkedIn",
+        "url": "www.linkedin.com/in/rajat-ranjan-5ab89a323"
+      }
+    ]
+  },
+  "experience": [
+    {
+      "company": "Alle Technology",
+      "role": "Assistant Consultant – Microsoft Dynamics 365 Business Central",
+      "dates": "Jul 2025 – Present",
+      "location": "",
+      "bullets": [
+        "Designed and developed business applications by building custom data models, user interfaces, and backend logic to support real-world operational workflows.",
+        "Designed and developed a Copilot AI agent currently live on the Alletec website, enabling intelligent query handling, workflow assistance, and improved user interaction through AI-driven responses.",
+        "Worked across finance and supply chain workflows, translating functional requirements into scalable application features used in day-to-day operations.",
+        "Built and tested REST API integrations enabling secure data exchange between internal applications and external web platforms.",
+        "Contributed to debugging, performance optimization, and enhancement of live application environments to ensure high reliability and usability.",
+        "Participated in sandbox testing, version management, and deployment processes as part of the application release lifecycle.",
+        "Collaborated with functional stakeholders to convert business problems into practical, production-ready technical solutions."
+      ]
+    },
+    {
+      "company": "Neugence Technology Pvt. Ltd.",
+      "role": "Business Central Analyst Intern",
+      "dates": "May 2024 – Jul 2025",
+      "location": "",
+      "bullets": [
+        "Assisted in implementation and configuration of Microsoft Dynamics 365 Business Central for client projects.Supported automation initiatives to streamline manual reporting tasks, improving efficiency and service delivery.",
+        "Supported requirement gathering, gap analysis, and documentation for finance and supply chain processes."
+      ]
+    },
+    {
+      "company": "Qualtech Consultant Pvt. Ltd.",
+      "role": "Data Management Analyst Intern",
+      "dates": "Aug – Oct 2023",
+      "location": "Gurugram, Haryana, India",
+      "bullets": [
+        "Assisted in the development and optimization of data management solutions, focusing on the efficient storage, retrieval, and processing of large datasets.",
+        "Collaborated with cross-functional teams to understand client requirements and translate them into data workflows and reporting solutions.",
+        "Collaborated with cross-functional teams to gather and analyze data requirements, ensuring the alignment of data strategies with business goals.",
+        "Implemented data cleaning and transformation processes to enhance the quality and consistency of data used in analytics and reporting.",
+        "Built dashboards and visual reports, enabling clients to make real-time, data-driven decisions.",
+        "Supported the creation of data visualization tools and dashboards, enabling stakeholders to make informed decisions based on real-time data insights.",
+        "Supported automation initiatives to streamline manual reporting tasks, improving efficiency and service delivery.",
+        "Contributed to the automation of routine data tasks, reducing manual workload and improving overall productivity.",
+        "Contributed to internal discussions on optimizing reporting and data handling strategies for client-facing use cases."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Forecast Crop Yields Using Machine Learning",
+      "stack": ["Python", "TensorFlow", "MySQL", "Decision Tree", "Random Forest", "XGBoost"],
+      "bullets": [
+        "Developed a predictive model integrating meteorological data and pesticide usage to improve yield forecasting accuracy.",
+        "Tested models like Decision Tree, Random Forest, and XGBoost (achieved R² = 0.961). Built with Python, TensorFlow, and MySQL, along with a dashboard for stakeholders to visualize predictions and actionable insights."
+      ],
+      "links": []
+    },
+    {
+      "title": "Sign Language Recognition",
+      "stack": ["Python", "OpenCV", "NumPy"],
+      "bullets": [
+        "Designed a computer vision model to recognize numbers in sign language, enabling accessibility-focused applications.",
+        "Implemented preprocessing and classification pipeline, achieving accurate recognition of numeric gestures."
+      ],
+      "links": []
+    },
+    {
+      "title": "AI-Powered Adaptive Traffic Light System – “Light Pulse”",
+      "stack": ["AI"],
+      "bullets": [
+        "Led a team to design and deploy a real-time, AI-driven traffic management system. Reduced average wait time by 40% and improved flow efficiency to 89%, while presenting results through visualization and client-focused reporting."
+      ],
+      "links": []
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming & ERP",
+      "items": ["AL", "Python", "JavaScript", "SQL", "APIs (OData/REST)"]
+    },
+    {
+      "category": "ERP Systems",
+      "items": ["Microsoft Dynamics 365 Business Central (Customization, Extensions, Data Migration, Reporting)"]
+    },
+    {
+      "category": "Databases",
+      "items": ["SQL Server", "MySQL"]
+    },
+    {
+      "category": "Reporting & Analytics",
+      "items": ["Power BI", "Business Central Reports", "Data Visualization", "Data Management", "Data Analysis"]
+    },
+    {
+      "category": "DevOps & Tools",
+      "items": ["Azure DevOps", "Git", "Docker"]
+    },
+    {
+      "category": "Cloud Platforms",
+      "items": ["Microsoft Azure", "AWS"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Vellore Institute of Technology, Vellore",
+      "degree": "B.Tech. in Computer Science & Engineering",
+      "dates": "Sep 2021 - Aug 2025"
+    },
+    {
+      "institution": "OPG World School",
+      "degree": "",
+      "dates": "2018 - 2021"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Crop Yield Model Accuracy",
+      "context": "Achieved R² = 0.961 using XGBoost, Random Forest, and Decision Tree."
+    },
+    {
+      "title": "Traffic Flow Optimization",
+      "context": "Reduced average wait time by 40% and improved flow efficiency to 89% with AI-driven traffic management system."
+    }
+  ],
+  "certifications": [],
+  "awards": [],
+  "extra": [
+    "Former Qualtech Consultant Private Limited intern | Vit’25 CSE"
+  ]
+}
